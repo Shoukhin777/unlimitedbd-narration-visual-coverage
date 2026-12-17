@@ -1,0 +1,9 @@
+# UnlimitedBD Narration Visual Coverage
+
+> Compare timed narration concepts against annotated shots to identify uncovered claims and prolonged visual mismatch.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Requires trusted human or external semantic annotations; no speech recognition, vision inference or verification of narration truth. Coverage is not aesthetic certification.
